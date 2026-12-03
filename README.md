@@ -8,7 +8,7 @@ Cada proyecto vive en su propia carpeta, con sus datos, su documentación y los 
 
 | # | Proyecto | Herramientas | Estado |
 |---|----------|--------------|--------|
-| 1 | [Riwi Asistencia](#proyecto-1--riwi-asistencia) | Google Sheets, Google Forms, Looker Studio | En curso |
+| 1 | [Riwi Asistencia](#proyecto-1--riwi-asistencia) | Google Sheets, Google Forms, Looker Studio | Completado |
 
 ---
 
@@ -24,9 +24,9 @@ Base de datos de asistencia para el curso de Análisis de Datos de Riwi, más un
 
 ### Enlaces
 
-- Base de datos en Google Sheets (solo lectura): `PEGAR_AQUÍ_EL_ENLACE`
-- Formulario «Registro de asistencia» (para responder): `PEGAR_AQUÍ_EL_ENLACE_viewform`
-- Dashboard en Looker Studio (próximamente): `PEGAR_AQUÍ_EL_ENLACE`
+- **Base de datos en Google Sheets (solo lectura):** [Abrir Google Sheets](https://docs.google.com/spreadsheets/d/1WCT8R6s2_cnhSpYqBX3YNvu6BNOZy4l-fj82zFQ94ns/edit?usp=sharing)
+- **Formulario «Registro de asistencia» (para responder):** [Abrir Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSdof7OWavPoldga5dCDd2PUGBOHKRUGQRIPIM7hNC-Cn_6n3w/viewform?usp=header)
+- **Dashboard en Looker Studio:** [Ver Dashboard interactivo](https://datastudio.google.com/reporting/b6120959-bc3b-4dc3-bac6-0fd5ff848b7a)
 
 ### Estructura de la base de datos
 
@@ -52,7 +52,7 @@ Base de datos de asistencia para el curso de Análisis de Datos de Riwi, más un
 | `Estado` | `Presente`, `Tarde`, `Ausente` o `Excusa` |
 | `HoraLlegada` | Hora en que llegó el coder (vacía si no asistió) |
 | `MinutosTarde` | Minutos de retraso respecto a las 6:00 a.m. |
-| `Justificacion` | Motivo, cuando el estado es `Excusa` |
+| `Justificacion` | Motivo, cuando el estado es `Tarde` o `Excusa` |
 | `Clan` | Clan del coder |
 | `DiaSemana` | Día de la semana de la sesión |
 | `EsAsistencia` | 1 si el estado es `Presente` o `Tarde`; 0 en los demás casos |
@@ -67,23 +67,23 @@ Base de datos de asistencia para el curso de Análisis de Datos de Riwi, más un
 
 ### Formulario de registro
 
-El formulario «Registro de asistencia» recoge: marca temporal, `CoderID`, sesión, estado, hora de llegada y justificación. Está vinculado a la hoja de cálculo, de modo que cada envío se guarda como una fila en la pestaña de respuestas.
+El formulario «Registro de asistencia» recoge: marca temporal, `CoderID` (C001 a C030), sesión (S001 a S012), estado (`Presente`, `Tarde`, `Ausente`, `Excusa`), hora de llegada y justificación (para estados `Tarde` o `Excusa`). Está vinculado a la hoja de cálculo, de modo que cada envío se guarda como una fila en la pestaña de respuestas.
 
 ### Cómo reproducirlo
 
-1. Abre el enlace de Google Sheets y haz una copia (Archivo → Hacer una copia), o importa `Riwi_Asistencia_BD_.xlsx` en tu Drive.
-2. Conecta la pestaña `Asistencias` a Looker Studio (Crear → Informe → Hojas de cálculo de Google).
+1. Abre el enlace de Google Sheets y haz una copia (**Archivo → Hacer una copia**), o importa `Riwi_Asistencia_BD_.xlsx` en tu Google Drive.
+2. Conecta la pestaña `Asistencias` a Looker Studio (**Crear → Informe → Hojas de cálculo de Google**).
 3. Crea los campos calculados y los gráficos descritos en la documentación del dashboard.
 
 ---
 
 ## Estructura del repositorio
 
-```
+```text
 /
 ├── README.md
 └── riwi-asistencia/
     ├── Riwi_Asistencia_BD_.xlsx
-    └── docs/            (capturas o PDF del formulario y del dashboard)
-```
-
+    └── docs/
+        ├── Links de acceso.pdf
+        └── Registro_de_asistencia_formulario.pdf
