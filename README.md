@@ -21,12 +21,24 @@ Base de datos de asistencia para el curso de Análisis de Datos de Riwi, más un
 ### Contenido
 
 - `Riwi_Asistencia_BD_.xlsx`: copia en Excel de la base de datos. Es una copia fija; la versión viva está en Google Sheets (ver enlaces).
+- `docs/Riwi_Asistencia_looker.pdf`: exportación en PDF de las vistas y hallazgos del dashboard en Looker Studio.
+- `docs/Registro_de_asistencia_formulario.pdf`: vista impresa del formulario de registro.
+- `docs/Links de acceso.pdf`: respaldo de enlaces del proyecto.
 
 ### Enlaces
 
 - **Base de datos en Google Sheets (solo lectura):** [Abrir Google Sheets](https://docs.google.com/spreadsheets/d/1WCT8R6s2_cnhSpYqBX3YNvu6BNOZy4l-fj82zFQ94ns/edit?usp=sharing)
 - **Formulario «Registro de asistencia» (para responder):** [Abrir Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSdof7OWavPoldga5dCDd2PUGBOHKRUGQRIPIM7hNC-Cn_6n3w/viewform?usp=header)
 - **Dashboard en Looker Studio:** [Ver Dashboard interactivo](https://datastudio.google.com/reporting/b6120959-bc3b-4dc3-bac6-0fd5ff848b7a)
+
+### Resumen del dashboard (`26 oct 2026 - 20 nov 2026`)
+
+- **% Asistencia general:** `48,61%` (con caída tras la segunda semana).
+- **% Puntualidad:** `53,14%`.
+- **Minutos tarde (promedio):** `23,38` min.
+- **Ausencias totales:** `93`.
+- **Por clan y día:** **Richie** presenta la menor asistencia (`42,5%`) y menor proporción de inasistencias justificadas (`42%` con excusa); el **viernes** registra la asistencia más baja (`45%`).
+- **Seguimiento:** **20 de los 30 coders** (`66,67%`) acumulan 3 o más ausencias (con 16 casos concentrados en Richie y Ubuntu, destacando `C011` y `C020` con 6 ausencias cada uno).
 
 ### Estructura de la base de datos
 
@@ -86,4 +98,5 @@ El formulario «Registro de asistencia» recoge: marca temporal, `CoderID` (C001
     ├── Riwi_Asistencia_BD_.xlsx
     └── docs/
         ├── Links de acceso.pdf
-        └── Registro_de_asistencia_formulario.pdf
+        ├── Registro_de_asistencia_formulario.pdf
+        └── Riwi_Asistencia_looker.pdf
